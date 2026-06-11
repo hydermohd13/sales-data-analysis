@@ -1,3 +1,13 @@
+## Top Customers
+
+![Top Customers](top_customer.png)
+
+## Top Products
+
+![Top Products](top_products.png)
+
+
+
 1> Sales Data Analysis Project
 
 2> Project Overview
